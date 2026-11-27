@@ -19,6 +19,7 @@ def select():
                     return select()
                 else:
                     print("игра окончена")
+                    break
         else:
             print("введено не то число!")
 select()    
