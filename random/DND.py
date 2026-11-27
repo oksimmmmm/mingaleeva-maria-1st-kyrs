@@ -7,18 +7,6 @@ import random
 
 # cube()
 
-# prodict = ["ручки","арбуз","ластик","конфеты","сыр","чипсы","спрайт","мята", "и еще что то там"]
-# while True:
-#     num = int(input("введите число"))
-#     if num == 1:
-#         name = input("введите название товара:")
-#         prodict.append(name)
-#     elif num == 2:
-#         print(random.choice(prodict))
-#         print(f" всего товаров было: {len(prodict)}")
-#         break
-
-
 # many_1 = ["орёл","решка"]
 # num = random.randint(1,2)
 
