@@ -45,6 +45,3 @@ button_2.pack(pady= 20, padx= 60)
 window.mainloop()
 
 
-
-
-67chibyrK#MarmeLaDka
